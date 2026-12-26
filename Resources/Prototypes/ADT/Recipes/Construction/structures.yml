@@ -694,6 +694,32 @@
     - !type:WallmountCondition
 
 - type: construction
+  id: ADTWallDiagonal
+  name: construction-wall-diagonal
+  graph: Girder
+  startNode: startWallDiagonal
+  targetNode: wallDiagonal
+  placementMode: SnapgridCenter
+  canRotate: true
+  objectType: Structure
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  id: ADTWallReinforcedDiagonal
+  name: construction-wall-reinforced-diagonal
+  graph: Girder
+  startNode: startReinforcedWallDiagonal
+  targetNode: reinforcedWallDiagonal
+  placementMode: SnapgridCenter
+  canRotate: true
+  objectType: Structure
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
   id: ADTSnowmanRecipe
   name: construction-name-snowman
   description: construction-desc-snowman
